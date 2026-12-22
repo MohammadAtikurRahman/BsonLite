@@ -1,6 +1,8 @@
 # BsonLite
 
-**A portable MongoDB-based local database for Node.js and Windows, with native encrypted storage and automatic engine setup.**
+**BsonLite is a portable MongoDB-based local database for Node.js on Windows.** Store and query BSON documents offline. BsonLite starts its bundled engine automatically and encrypts database files on disk.
+
+[Official website](https://bsonlite.com/) · [Documentation](https://bsonlite.com/docs/) · [Downloads](https://bsonlite.com/download.html) · [BsonLite Console](https://bsonlite.com/console.html)
 
 ## Products and downloads
 
@@ -10,9 +12,7 @@
 | **`bsonlite-sdk`** | The npm package for BsonLite. |
 | **BsonLite Console** | The desktop GUI, integrated query console and optional terminal CLI. |
 
-[Download BsonLite](https://bsonlite.com/download.html) · [BsonLite Console](https://bsonlite.com/console.html) · [Documentation](https://bsonlite.com/docs/) · [Support development](https://buymeacoffee.com/bsonlite)
-
-Install the npm package with `npm i bsonlite-sdk`, then import it with `require('bsonlite-sdk')`. The database engine is included. Existing older data files need the documented logical upgrade before switching engine generations; see the [migration guide](https://bsonlite.com/docs/migration.html).
+Install the npm package with `npm i bsonlite-sdk`, then import it with `require('bsonlite-sdk')`. If you have data from the previous engine, follow the [migration guide](https://bsonlite.com/docs/migration.html) before upgrading.
 
 The default core is **BsonLite 0.7.0-alpha.0, engine 9.0.4 and driver 7.7.0**. Ordinary `npm run build` and `npm run build:preview` select this profile and write `dist/BsonLite.cjs`.
 
@@ -113,5 +113,6 @@ BsonLite requires a Node.js runtime. Clean Windows desktop/GUI testing, target-m
 - [Database upgrade](native/modern/UPGRADE.md)
 - [npm preparation and publishing](https://github.com/MohammadAtikurRahman/Bsonlite-SDK/blob/main/MODERN_ENGINE.md)
 - [Contributing](CONTRIBUTING.md)
+- [Support development](https://buymeacoffee.com/bsonlite)
 
 The JavaScript wrapper is MIT licensed. The modified engine remains SSPL-1.0. Matching modified engine source and component notices must accompany distribution; the wrapper does not relicense the engine.
