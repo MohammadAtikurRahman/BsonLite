@@ -2,7 +2,7 @@
 
 **BsonLite is a portable MongoDB-based local database for Node.js on Windows.** Store and query BSON documents offline. BsonLite starts its bundled engine automatically and encrypts database files on disk.
 
-[Official website](https://bsonlite.com/) · [Documentation](https://bsonlite.com/docs/) · [Downloads](https://bsonlite.com/download.html) · [BsonLite Console](https://bsonlite.com/console.html)
+[Official BsonLite website](https://bsonlite.com/) · [Documentation](https://bsonlite.com/docs/) · [Node.js quick start](https://bsonlite.com/docs/installation.html) · [Windows downloads](https://bsonlite.com/download.html) · [BsonLite Console](https://bsonlite.com/console.html)
 
 ## Products and downloads
 
@@ -42,7 +42,7 @@ main().catch(console.error);
 
 Call `await BsonLite.disconnect()` when the application exits. Data defaults to `./Database`. CommonJS and ESM default imports are supported. Use `BsonLite.BSON` and `BsonLite.ObjectId` when creating typed query values.
 
-A running app appears in BsonLite Console 0.3.0 automatically. The GUI is a separate application. See the [Console guide](CONSOLE.md) and [software page](https://bsonlite.com/console.html).
+A running app appears automatically in BsonLite Console. The GUI is a separate application. See the [Console guide](CONSOLE.md) and [software page](https://bsonlite.com/console.html).
 
 ## Develop from source
 
